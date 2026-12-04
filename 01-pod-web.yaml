@@ -1,0 +1,15 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  labels:
+    version: "1.27"
+    run: web
+  name: web
+spec:
+  containers:
+  - image: nginx:1.27
+    name: web
+    resources: {}
+  dnsPolicy: ClusterFirst
+  restartPolicy: Always
+status: {}
